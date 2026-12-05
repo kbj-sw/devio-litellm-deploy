@@ -1,5 +1,9 @@
 # devio-litellm-deploy
 
+## 元記事
+
+- https://dev.classmethod.jp/articles/python-litellm-deploy/
+
 ## このリポジトリについて
 
 DevelopersIO（dev.classmethod.jp）の記事で使ったサンプルコードです。
